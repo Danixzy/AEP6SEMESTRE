@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dev Planner logo">
+  <defs>
+    <linearGradient id="dp-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#0f172a" />
+  <path d="M18 18h16c7 0 12 5 12 12s-5 12-12 12h-8v12h-8z" fill="url(#dp-gradient)" />
+  <circle cx="34" cy="30" r="6" fill="#f8fafc" />
+</svg>
